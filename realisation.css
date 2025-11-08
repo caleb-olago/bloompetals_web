@@ -1,0 +1,72 @@
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.rea-hero {
+  background: linear-gradient(180deg, #fff3f7 0%, #fffaf7 100%);
+  border: 1px solid #e8e2dc;
+  padding: 24px 22px;
+  margin: 20px 0 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.rea-hero h1 {
+  font-family: "Pacifico", cursive;
+  color: #ff6b9a;
+  font-size: 40px;
+  margin: 0 0 8px 0;
+}
+
+.rea-hero p {
+  color: #555;
+  line-height: 1.7;
+  margin: 0 auto;
+  max-width: 760px;
+}
+
+
+.mosaic {
+  column-count: 3;
+  column-gap: 14px;
+  margin-bottom: 28px;
+}
+
+.card {
+  border: 1px solid #e8e2dc;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  margin: 0 0 14px;
+  overflow: hidden;
+  
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid #e8e2dc;
+}
+
+.card h3 {
+  font-size: 18px;
+  color: #333;
+  padding: 10px 12px;
+  margin: 0;
+  
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  transition: transform .15s ease;
+}
+
+/*  responsive */
+@media (max-width: 900px) {
+  .mosaic { column-count: 2; }
+}
+
+@media (max-width: 560px) {
+  .mosaic { column-count: 1; }
+}
